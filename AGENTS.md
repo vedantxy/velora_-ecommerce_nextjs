@@ -1,9 +1,11 @@
-<!-- BEGIN:nextjs-agent-rules -->
+# Workspace Agent Guidelines — Velora E-Commerce
 
-## This is NOT the Next.js you know
+This repository integrates two developer productivity skills under `.agents/skills/`:
 
-This version has breaking changes — APIs, conventions, and file structure may all differ from your training data. Read the relevant guide in `node_modules/next/dist/docs/` (resolved from this file's directory; in monorepos the `next` package may not be visible from the repo root) before writing any code. Heed deprecation notices.
+- **Ponytail** (`.agents/skills/ponytail/SKILL.md`, `ponytail-audit`, `ponytail-review`): Enforce the smallest complete change, reuse existing helpers and shared services (`src/lib/services/*`, `src/lib/order-status.ts`, `src/lib/validations/*`), avoid redundant dependencies or wrappers, and never skip trust-boundary validation, security, or accessibility.
+- **Caveman** (`.agents/skills/caveman/SKILL.md`, `caveman-review`, `caveman-commit`): Keep terminal status, code review comments, and commit messages terse, accurate, and high-signal while preserving exact code, paths, and error payloads.
 
-This block is written and re-added by `next dev` — verify at `node_modules/next/dist/server/lib/generate-agent-files.js`. Removing it from a diff only re-creates the uncommitted change; committing it with your work keeps the tree clean.
-
-<!-- END:nextjs-agent-rules -->
+## Architecture Invariants
+- App Router only (`src/app/`), MongoDB + Mongoose (`src/models/`), Auth.js (`src/auth.ts`), Zustand (`src/lib/stores/`), React Hook Form + Zod (`src/lib/validations/`).
+- No TanStack Query, no Redux Toolkit, no real payment gateway (COD only).
+- Server is the authoritative source for pricing, stock checks, order transitions, and role enforcement.
