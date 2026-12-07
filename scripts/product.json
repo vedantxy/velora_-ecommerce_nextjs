@@ -1,0 +1,423 @@
+[
+  {
+    "name": "Apple iPhone 13 Pro",
+    "description": "Surgical-grade stainless steel flagship smartphone with a 6.1-inch Super Retina XDR ProMotion 120Hz display, A15 Bionic chip, and pro triple-camera array with macro photography.",
+    "price": 79999,
+    "stock": 16,
+    "category": "electronics",
+    "subCategory": "mobile",
+    "brand": "Apple",
+    "images": [
+      "/images/products/iphone-13-pro-1.webp",
+      "/images/products/iphone-13-pro-2.webp",
+      "/images/products/iphone-13-pro-3.webp"
+    ],
+    "variants": [
+      "128GB Sierra Blue",
+      "256GB Graphite",
+      "512GB Gold"
+    ],
+    "rating": 4.1,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Samsung Galaxy S10 Plus",
+    "description": "Edge-to-edge Dynamic AMOLED flagship handset with ultrasonic in-display fingerprint sensing, triple rear camera array, and wireless PowerShare.",
+    "price": 46999,
+    "stock": 11,
+    "category": "electronics",
+    "subCategory": "mobile",
+    "brand": "Samsung",
+    "images": [
+      "/images/products/galaxy-s10-studio-1.webp",
+      "/images/products/galaxy-s10-studio-2.webp",
+      "/images/products/galaxy-s10-studio-3.webp"
+    ],
+    "variants": [
+      "128GB Prism White",
+      "256GB Ceramic Black"
+    ],
+    "rating": 3.1,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Apple AirPods Max Studio ANC",
+    "description": "High-fidelity over-ear wireless headphones engineered with custom 40mm dynamic drivers, pro-grade Active Noise Cancellation, Spatial Audio, and breathable knit-mesh canopy.",
+    "price": 54900,
+    "stock": 14,
+    "category": "electronics",
+    "subCategory": "audio",
+    "brand": "Apple",
+    "images": [
+      "/images/products/airpods-max-silver-1.webp"
+    ],
+    "variants": [
+      "Silver",
+      "Space Grey",
+      "Sky Blue"
+    ],
+    "rating": 3.5,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Apple HomePod Mini Speaker",
+    "description": "Compact computational audio speaker delivering rich 360-degree acoustic dispersion, seamless multi-room intercom, and responsive smart home control.",
+    "price": 9900,
+    "stock": 22,
+    "category": "electronics",
+    "subCategory": "audio",
+    "brand": "Apple",
+    "images": [
+      "/images/products/homepod-mini-speaker-1.webp"
+    ],
+    "variants": [
+      "Space Grey",
+      "Midnight",
+      "White"
+    ],
+    "rating": 4.6,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "MacBook Pro 14-Inch Space Grey",
+    "description": "Liquid Retina XDR 14-inch workstation built in precision-milled aluminum with studio-quality three-mic array, six-speaker spatial sound, and all-day battery endurance.",
+    "price": 159900,
+    "stock": 4,
+    "category": "electronics",
+    "subCategory": "laptops",
+    "brand": "Apple",
+    "images": [
+      "/images/products/macbook-pro-14-1.webp",
+      "/images/products/macbook-pro-14-2.webp",
+      "/images/products/macbook-pro-14-3.webp"
+    ],
+    "variants": [
+      "16GB / 512GB Space Grey",
+      "32GB / 1TB Silver"
+    ],
+    "rating": 3.6,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Dell XPS 13 9300 Ultrabook",
+    "description": "Four-sided InfinityEdge 13.4-inch ultrabook crafted from CNC-machined aluminum and carbon fiber palm rest for effortless travel productivity.",
+    "price": 104999,
+    "stock": 9,
+    "category": "electronics",
+    "subCategory": "laptops",
+    "brand": "Dell",
+    "images": [
+      "/images/products/dell-xps-13-1.webp",
+      "/images/products/dell-xps-13-2.webp",
+      "/images/products/dell-xps-13-3.webp"
+    ],
+    "variants": [
+      "16GB / 512GB Platinum Silver",
+      "16GB / 1TB Frost"
+    ],
+    "rating": 2.7,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Savile Blue & Black Check Shirt",
+    "description": "Brushed two-ply combed cotton button-down shirt featuring structured collar stays, mother-of-pearl buttons, and tailored gusseted side seams.",
+    "price": 3299,
+    "stock": 20,
+    "category": "fashion",
+    "subCategory": "shirts",
+    "brand": "Atelier Savile",
+    "images": [
+      "/images/products/oxford-check-shirt-1.webp",
+      "/images/products/oxford-check-shirt-2.webp",
+      "/images/products/oxford-check-shirt-3.webp"
+    ],
+    "variants": [
+      "S / Midnight Check",
+      "M / Midnight Check",
+      "L / Midnight Check"
+    ],
+    "rating": 3.6,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Heritage Woven Plaid Overshirt",
+    "description": "Heavyweight yarn-dyed flannel overshirt designed for effortless layering across crisp mornings and cool evenings.",
+    "price": 3899,
+    "stock": 15,
+    "category": "fashion",
+    "subCategory": "shirts",
+    "brand": "Heritage Co",
+    "images": [
+      "/images/products/heritage-plaid-shirt-1.webp",
+      "/images/products/heritage-plaid-shirt-2.webp",
+      "/images/products/heritage-plaid-shirt-3.webp"
+    ],
+    "variants": [
+      "M / Terracotta Plaid",
+      "L / Terracotta Plaid",
+      "XL / Espresso"
+    ],
+    "rating": 3.5,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Nike Air Jordan 1 Retro Court",
+    "description": "Iconic high-top leather court silhouette featuring Air-Sole heel cushioning, perforated toe box ventilation, and heritage cupsole traction.",
+    "price": 14995,
+    "stock": 8,
+    "category": "fashion",
+    "subCategory": "footwear",
+    "brand": "Nike",
+    "images": [
+      "/images/products/air-jordan-1-retro-1.webp",
+      "/images/products/air-jordan-1-retro-2.webp",
+      "/images/products/air-jordan-1-retro-3.webp"
+    ],
+    "variants": [
+      "UK 8 / Bred",
+      "UK 9 / Bred",
+      "UK 10 / Bred"
+    ],
+    "rating": 4.8,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Puma Future Rider Trainers",
+    "description": "Lightweight ripstop nylon and suede street runners built on a shock-absorbing Federbein outsole and Rider Foam midsole.",
+    "price": 6999,
+    "stock": 3,
+    "category": "fashion",
+    "subCategory": "footwear",
+    "brand": "Puma",
+    "images": [
+      "/images/products/puma-future-rider-1.webp",
+      "/images/products/puma-future-rider-2.webp",
+      "/images/products/puma-future-rider-3.webp"
+    ],
+    "variants": [
+      "UK 8 / Classic Multi",
+      "UK 9 / Classic Multi",
+      "UK 10 / Slate"
+    ],
+    "rating": 4.9,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Atelier Full-Grain Leather Tote",
+    "description": "Hand-finished vegetable-tanned leather carryall with reinforced bridle handles, zip-top brass closure, and padded interior laptop divider.",
+    "price": 8999,
+    "stock": 13,
+    "category": "fashion",
+    "subCategory": "bags",
+    "brand": "Atelier Savile",
+    "images": [
+      "/images/products/heshe-leather-tote-1.webp",
+      "/images/products/heshe-leather-tote-2.webp",
+      "/images/products/heshe-leather-tote-3.webp"
+    ],
+    "variants": [
+      "Cognac Tan",
+      "Espresso Brown"
+    ],
+    "rating": 4.9,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Nordic Minimalist Day Backpack",
+    "description": "Clean architectural 18L commuter backpack crafted in water-resistant pebbled vegan leather with hidden quick-access pocket and contoured shoulder straps.",
+    "price": 5499,
+    "stock": 25,
+    "category": "fashion",
+    "subCategory": "bags",
+    "brand": "NordicTech",
+    "images": [
+      "/images/products/minimalist-day-backpack-1.webp",
+      "/images/products/minimalist-day-backpack-2.webp",
+      "/images/products/minimalist-day-backpack-3.webp"
+    ],
+    "variants": [
+      "Chalk Ivory",
+      "Matte Stone"
+    ],
+    "rating": 3.4,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Solstice Sculptural Table Lamp",
+    "description": "Architectural bedside and study lamp pairing a matte stoneware silhouette with a soft-diffusing linen shade for warm 2700K evening light.",
+    "price": 5999,
+    "stock": 17,
+    "category": "home",
+    "subCategory": "lighting",
+    "brand": "Solstice Home",
+    "images": [
+      "/images/products/solstice-table-lamp-1.webp"
+    ],
+    "variants": [
+      "Warm Linen Shade",
+      "Sandstone Base"
+    ],
+    "rating": 3.5,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Kyoto Glazed Ceramic Planter",
+    "description": "Wheel-thrown stoneware planter with matching drainage saucer, crafted for indoor botanical displays on consoles and window ledges.",
+    "price": 2299,
+    "stock": 26,
+    "category": "home",
+    "subCategory": "decor",
+    "brand": "Solstice Home",
+    "images": [
+      "/images/products/ceramic-planter-pot-1.webp",
+      "/images/products/ceramic-planter-pot-2.webp",
+      "/images/products/ceramic-planter-pot-3.webp"
+    ],
+    "variants": [
+      "Matte Terracotta",
+      "Warm Ivory"
+    ],
+    "rating": 3,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "African Cherry Bedside Table",
+    "description": "Solid African cherry nightstand featuring soft-close dovetail drawer joinery, tapered mid-century legs, and hand-rubbed satin oil finish.",
+    "price": 18499,
+    "stock": 5,
+    "category": "home",
+    "subCategory": "decor",
+    "brand": "Solstice Home",
+    "images": [
+      "/images/products/african-cherry-bedside-1.webp",
+      "/images/products/african-cherry-bedside-2.webp",
+      "/images/products/african-cherry-bedside-3.webp"
+    ],
+    "variants": [
+      "Natural Cherry",
+      "Smoked Walnut"
+    ],
+    "rating": 2.9,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Annibale Bouclé Accent Sofa",
+    "description": "Italian-inspired low-profile lounge sofa upholstered in tactile woven bouclé over kiln-dried hardwood framing and high-resilience cushions.",
+    "price": 42999,
+    "stock": 4,
+    "category": "home",
+    "subCategory": "furniture",
+    "brand": "Solstice Home",
+    "images": [
+      "/images/products/colombo-lounge-sofa-1.webp",
+      "/images/products/colombo-lounge-sofa-2.webp",
+      "/images/products/colombo-lounge-sofa-3.webp"
+    ],
+    "variants": [
+      "Ivory Bouclé",
+      "Warm Oat"
+    ],
+    "rating": 3.9,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Longines Master Collection Automatic",
+    "description": "Swiss automatic mechanical timepiece with guilloché barleycorn dial, blued steel hands, sapphire exhibition caseback, and alligator leather strap.",
+    "price": 124999,
+    "stock": 6,
+    "category": "accessories",
+    "subCategory": "watches",
+    "brand": "Longines",
+    "images": [
+      "/images/products/longines-master-watch-1.webp",
+      "/images/products/longines-master-watch-2.webp",
+      "/images/products/longines-master-watch-3.webp"
+    ],
+    "variants": [
+      "40mm Silver Barleycorn",
+      "42mm Midnight Blue"
+    ],
+    "rating": 3.9,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Cellini Moonphase Heritage Watch",
+    "description": "Classic double-bezel dress watch featuring an astronomical moonphase subdial, domed sapphire crystal, and hand-stitched calfskin strap.",
+    "price": 89500,
+    "stock": 2,
+    "category": "accessories",
+    "subCategory": "watches",
+    "brand": "Meridian",
+    "images": [
+      "/images/products/rolex-cellini-moonphase-1.webp",
+      "/images/products/rolex-cellini-moonphase-2.webp",
+      "/images/products/rolex-cellini-moonphase-3.webp"
+    ],
+    "variants": [
+      "39mm Rose Gold / Brown",
+      "39mm White / Black"
+    ],
+    "rating": 2.6,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Riviera Classic Polarized Sunglasses",
+    "description": "Hand-polished cellulose acetate frames fitted with UV400 polarized sun lenses and five-barrel stainless hinges.",
+    "price": 4299,
+    "stock": 24,
+    "category": "accessories",
+    "subCategory": "eyewear",
+    "brand": "Riviera",
+    "images": [
+      "/images/products/riviera-classic-sunglasses-1.webp",
+      "/images/products/riviera-classic-sunglasses-2.webp",
+      "/images/products/riviera-classic-sunglasses-3.webp"
+    ],
+    "variants": [
+      "Tortoise Amber",
+      "Jet Obsidian"
+    ],
+    "rating": 3.9,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Oslo Emerald & Obsidian Eyewear",
+    "description": "Featherlight sculptural frames featuring dual-tone acetate rims, titanium nose pads, and anti-reflective blue-light lenses.",
+    "price": 3899,
+    "stock": 0,
+    "category": "accessories",
+    "subCategory": "eyewear",
+    "brand": "Riviera",
+    "images": [
+      "/images/products/oslo-emerald-frames-1.webp",
+      "/images/products/oslo-emerald-frames-2.webp",
+      "/images/products/oslo-emerald-frames-3.webp"
+    ],
+    "variants": [
+      "Forest Green / Black",
+      "Matte Charcoal"
+    ],
+    "rating": 4.5,
+    "numReviews": 0,
+    "isActive": true
+  }
+]
