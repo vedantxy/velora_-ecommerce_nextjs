@@ -1,0 +1,15 @@
+import type { ZodError } from "zod";
+
+export function zodToFieldErrors(
+  error: ZodError
+): Record<string, string[] | undefined> {
+  const fieldErrors: Record<string, string[]> = {};
+  for (const issue of error.issues) {
+    const key = issue.path.length > 0 ? issue.path.join(".") : "_form";
+    if (!fieldErrors[key]) {
+      fieldErrors[key] = [];
+    }
+    fieldErrors[key].push(issue.message);
+  }
+  return fieldErrors;
+}
